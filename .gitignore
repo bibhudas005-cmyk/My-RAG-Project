@@ -1,0 +1,11 @@
+# Hide API keys and secrets
+.env
+
+# Hide the massive virtual environment folder
+venv/
+.venv/
+env/
+
+# Hide messy cache files
+__pycache__/
+*.py[cod]
